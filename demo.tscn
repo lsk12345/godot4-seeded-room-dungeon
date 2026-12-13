@@ -1,0 +1,5 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://addons/seeded_room_dungeon/demo.tscn" id="1_demo"]
+
+[node name="SeededRoomDungeon" instance=ExtResource("1_demo")]
